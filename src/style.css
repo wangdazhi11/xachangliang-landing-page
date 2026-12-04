@@ -163,7 +163,7 @@ h6 {
   }
 }
 
-/* 主页移动端：新闻中心三列并排，三张卡片等宽等高 */
+/* 主页移动端：新闻中心一屏三张卡片，卡片等宽等高 */
 @media (max-width: 767px) {
   .news--mobile-3col > div {
     @apply px-2;
@@ -173,9 +173,6 @@ h6 {
   }
   .news--mobile-3col h2 + p {
     @apply text-base;
-  }
-  .news--mobile-3col .news__grid {
-    @apply grid-cols-3 gap-1.5;
   }
   .news--mobile-3col .news__item {
     @apply min-w-0 p-1.5 rounded-xl;

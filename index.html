@@ -384,21 +384,23 @@
 
     <!-- about - 放在scale-wrapper外，背景色可延伸至视口两端 -->
     <section id="about" class="about relative z-20 scroll-mt-[100px] bg-blue-100">
-      <div class="max-w-[1400px] mx-auto px-4 lg:px-8 pt-4 pb-6 lg:pt-10 lg:pb-16">
-        <!-- 标题行：图片浮动在右侧 -->
-        <div class="relative">
-          <!-- 图片浮动在右侧 -->
-          <div class="float-right ml-3 mb-2 w-32 xl:w-56 xl:max-w-[25%]">
-            <img src="/assets/about/gate.png" alt="about_image" class="w-full h-auto" />
+      <!-- 电脑端宽度与缩放后的首屏、新闻中心等主内容区一致（1117px） -->
+      <div class="max-w-[1400px] xl:max-w-[1117px] mx-auto px-4 lg:px-8 xl:px-0 pt-4 pb-6 lg:pt-10 lg:pb-16 xl:py-8">
+        <!-- 手机端：图片浮动在右侧，文字环绕；电脑端：左文右图 -->
+        <div class="relative xl:flex xl:items-center xl:gap-12">
+          <div class="float-right ml-3 mb-2 w-32 xl:float-none xl:order-2 xl:m-0 xl:w-[34%] xl:flex-shrink-0">
+            <img src="/assets/about/gate.png" alt="about_image" class="w-full h-auto xl:h-[280px] xl:object-cover xl:object-top xl:rounded-[28px] xl:shadow-xl" />
           </div>
+          <div class="xl:flex-1 xl:min-w-0">
           <!-- 标题 -->
-          <h2 class="text-2xl xl:text-5xl font-bold text-primary mb-3 xl:mb-5">官网简介</h2>
-          <!-- 文字环绕 -->
+          <h2 class="text-2xl xl:text-4xl font-bold text-primary mb-3 xl:mb-4">官网简介</h2>
+          <!-- 文字 -->
           <div class="text-sm xl:text-lg text-secondary leading-relaxed text-left">
             <p class="mb-2">西安长亮商贸有限公司成立2016年</p>
             <p class="mb-2">联系方式：王国栋，13619222442</p>
             <p class="mb-2">我们深耕西安多年，经验扎实。长期高价上门回收废旧电线电缆、铜铝不锈钢、稀有金属及工厂淘汰机电设备。自有专业施工团队，厂房钢结构拆除、大型设备拆解均可承接，拆除加回收一站式完成，省心高效。</p>
             <p>做生意，我们最讲究实在：免费上门评估，看货满意当场结算，严格为客户保密。长亮商贸干活利索，价格公道，期待跟您交个朋友，长期合作！</p>
+          </div>
           </div>
         </div>
       </div>
@@ -526,87 +528,150 @@
             </p>
           </div>
 
-          <div class="news__grid grid grid-cols-1 xl:grid-cols-3 gap-2">
-            <!-- grid item 1-->
-            <a
-              href="/cases.html#company"
-              class="news__item w-full border border-primary/20 rounded-2xl lg:rounded-[62px] p-3 lg:p-5 hover:bg-accent-secondary transition-all group cursor-pointer text-primary hover:text-primary mx-auto xl:mx-0 flex flex-col"
-            >
-              <img class="mb-3 lg:mb-5 w-full h-48 lg:h-[480px] object-cover rounded-xl lg:rounded-2xl" src="/assets/news/2e94c871f5e1a0c48d6ff22b5a4be4fc.jpg" alt="公司动态专区" />
-              <div class="flex flex-col gap-2 lg:gap-4">
-                <div>
-                  <span class="text-sm lg:text-3xl text-accent font-medium">公司新闻</span>
-                  <h3 class="text-lg lg:text-5xl font-bold mt-1 lg:mt-3">
-                    公司动态专区
-                  </h3>
-                  <p class="text-sm lg:text-3xl lg:leading-snug text-gray-500 mt-1 lg:mt-3">长亮商贸的最新消息与服务更新</p>
-                </div>
-                <div class="flex items-center justify-between">
-                  <p class="text-base lg:text-3xl text-gray-400" id="date-1"></p>
-                  <span
-                    class="news__arrow inline-flex items-center justify-center flex-shrink-0 bg-accent-secondary w-8 h-8 lg:w-[52px] lg:h-[52px] rounded-full group-hover:bg-white transition-all"
-                  >
-                    <i
-                      class="ri-arrow-right-s-line text-lg lg:text-3xl text-primary pl-1"
-                    ></i>
-                  </span>
-                </div>
-              </div>
-            </a>
+          <!-- 专区轮播：自动逐张切换，下方进度条显示当前位置 -->
+          <div class="news__slider swiper">
+            <div class="swiper-wrapper">
+                <!-- slide 1 -->
+                <a
+                  href="/cases.html#company"
+                  class="news__item swiper-slide !flex !h-auto flex-col border border-primary/20 rounded-2xl lg:rounded-[62px] p-3 lg:p-5 hover:bg-accent-secondary transition-all group cursor-pointer text-primary hover:text-primary"
+                >
+                  <img class="mb-3 lg:mb-5 w-full h-48 lg:h-[480px] object-cover rounded-xl lg:rounded-2xl" src="/assets/news/2e94c871f5e1a0c48d6ff22b5a4be4fc.jpg" alt="公司动态专区" />
+                  <div class="flex flex-col gap-2 lg:gap-4">
+                    <div>
+                      <span class="text-sm lg:text-3xl text-accent font-medium">公司新闻</span>
+                      <h3 class="text-lg lg:text-5xl font-bold mt-1 lg:mt-3">
+                        公司动态专区
+                      </h3>
+                      <p class="text-sm lg:text-3xl lg:leading-snug text-gray-500 mt-1 lg:mt-3">长亮商贸的最新消息与服务更新</p>
+                    </div>
+                    <div class="flex items-center justify-between">
+                      <p class="text-base lg:text-3xl text-gray-400" id="date-1"></p>
+                      <span
+                        class="news__arrow inline-flex items-center justify-center flex-shrink-0 bg-accent-secondary w-8 h-8 lg:w-[52px] lg:h-[52px] rounded-full group-hover:bg-white transition-all"
+                      >
+                        <i
+                          class="ri-arrow-right-s-line text-lg lg:text-3xl text-primary pl-1"
+                        ></i>
+                      </span>
+                    </div>
+                  </div>
+                </a>
 
-            <!-- grid item 2 -->
-            <a
-              href="/cases.html#industry"
-              class="news__item w-full border border-primary/20 rounded-2xl lg:rounded-[62px] p-3 lg:p-5 hover:bg-accent-secondary transition-all group cursor-pointer text-primary hover:text-primary mx-auto xl:mx-0 flex flex-col"
-            >
-              <img class="mb-3 lg:mb-5 w-full h-48 lg:h-[480px] object-cover rounded-xl lg:rounded-2xl" src="/assets/news/dcc874704e40c39122d3e81ff8598be0.jpeg" alt="行业认知专区" />
-              <div class="flex flex-col gap-2 lg:gap-4">
-                <div>
-                  <span class="text-sm lg:text-3xl text-blue-600 font-medium">行业洞察</span>
-                  <h3 class="text-lg lg:text-5xl font-bold mt-1 lg:mt-3">
-                    行业认知专区
-                  </h3>
-                  <p class="text-sm lg:text-3xl lg:leading-snug text-gray-500 mt-1 lg:mt-3">深入了解回收行业的专业知识与动态</p>
-                </div>
-                <div class="flex items-center justify-between">
-                  <p class="text-base lg:text-3xl text-gray-400" id="date-2"></p>
-                  <span
-                    class="news__arrow inline-flex items-center justify-center flex-shrink-0 bg-accent-secondary w-8 h-8 lg:w-[52px] lg:h-[52px] rounded-full group-hover:bg-white transition-all"
-                  >
-                    <i
-                      class="ri-arrow-right-s-line text-lg lg:text-3xl text-primary pl-1"
-                    ></i>
-                  </span>
-                </div>
-              </div>
-            </a>
+                <!-- slide 2 -->
+                <a
+                  href="/cases.html#industry"
+                  class="news__item swiper-slide !flex !h-auto flex-col border border-primary/20 rounded-2xl lg:rounded-[62px] p-3 lg:p-5 hover:bg-accent-secondary transition-all group cursor-pointer text-primary hover:text-primary"
+                >
+                  <img class="mb-3 lg:mb-5 w-full h-48 lg:h-[480px] object-cover rounded-xl lg:rounded-2xl" src="/assets/news/dcc874704e40c39122d3e81ff8598be0.jpeg" alt="行业认知专区" />
+                  <div class="flex flex-col gap-2 lg:gap-4">
+                    <div>
+                      <span class="text-sm lg:text-3xl text-blue-600 font-medium">行业洞察</span>
+                      <h3 class="text-lg lg:text-5xl font-bold mt-1 lg:mt-3">
+                        行业认知专区
+                      </h3>
+                      <p class="text-sm lg:text-3xl lg:leading-snug text-gray-500 mt-1 lg:mt-3">深入了解回收行业的专业知识与动态</p>
+                    </div>
+                    <div class="flex items-center justify-between">
+                      <p class="text-base lg:text-3xl text-gray-400" id="date-2"></p>
+                      <span
+                        class="news__arrow inline-flex items-center justify-center flex-shrink-0 bg-accent-secondary w-8 h-8 lg:w-[52px] lg:h-[52px] rounded-full group-hover:bg-white transition-all"
+                      >
+                        <i
+                          class="ri-arrow-right-s-line text-lg lg:text-3xl text-primary pl-1"
+                        ></i>
+                      </span>
+                    </div>
+                  </div>
+                </a>
 
-            <!-- grid item 3-->
-            <a
-              href="/cases.html#life"
-              class="news__item w-full border border-primary/20 rounded-2xl lg:rounded-[62px] p-3 lg:p-5 hover:bg-accent-secondary transition-all group cursor-pointer text-primary hover:text-primary mx-auto xl:mx-0 flex flex-col"
-            >
-              <img class="mb-3 lg:mb-5 w-full h-48 lg:h-[480px] object-cover rounded-xl lg:rounded-2xl" src="/assets/news/5a2e06fdca602f799b24113e07217a1b.jpeg" alt="生活感悟专区" />
-              <div class="flex flex-col gap-2 lg:gap-4">
-                <div>
-                  <span class="text-sm lg:text-3xl text-green-600 font-medium">精选推荐</span>
-                  <h3 class="text-lg lg:text-5xl font-bold mt-1 lg:mt-3">
-                    生活感悟专区
-                  </h3>
-                  <p class="text-sm lg:text-3xl lg:leading-snug text-gray-500 mt-1 lg:mt-3">分享废旧物资回收路上的点滴感悟</p>
-                </div>
-                <div class="flex items-center justify-between">
-                  <p class="text-base lg:text-3xl text-gray-400" id="date-3"></p>
-                  <span
-                    class="news__arrow inline-flex items-center justify-center flex-shrink-0 bg-accent-secondary w-8 h-8 lg:w-[52px] lg:h-[52px] rounded-full group-hover:bg-white transition-all"
-                  >
-                    <i
-                      class="ri-arrow-right-s-line text-lg lg:text-3xl text-primary pl-1"
-                    ></i>
-                  </span>
-                </div>
-              </div>
-            </a>
+                <!-- slide 3 -->
+                <a
+                  href="/cases.html#life"
+                  class="news__item swiper-slide !flex !h-auto flex-col border border-primary/20 rounded-2xl lg:rounded-[62px] p-3 lg:p-5 hover:bg-accent-secondary transition-all group cursor-pointer text-primary hover:text-primary"
+                >
+                  <img class="mb-3 lg:mb-5 w-full h-48 lg:h-[480px] object-cover rounded-xl lg:rounded-2xl" src="/assets/news/5a2e06fdca602f799b24113e07217a1b.jpeg" alt="生活感悟专区" />
+                  <div class="flex flex-col gap-2 lg:gap-4">
+                    <div>
+                      <span class="text-sm lg:text-3xl text-green-600 font-medium">精选推荐</span>
+                      <h3 class="text-lg lg:text-5xl font-bold mt-1 lg:mt-3">
+                        生活感悟专区
+                      </h3>
+                      <p class="text-sm lg:text-3xl lg:leading-snug text-gray-500 mt-1 lg:mt-3">分享废旧物资回收路上的点滴感悟</p>
+                    </div>
+                    <div class="flex items-center justify-between">
+                      <p class="text-base lg:text-3xl text-gray-400" id="date-3"></p>
+                      <span
+                        class="news__arrow inline-flex items-center justify-center flex-shrink-0 bg-accent-secondary w-8 h-8 lg:w-[52px] lg:h-[52px] rounded-full group-hover:bg-white transition-all"
+                      >
+                        <i
+                          class="ri-arrow-right-s-line text-lg lg:text-3xl text-primary pl-1"
+                        ></i>
+                      </span>
+                    </div>
+                  </div>
+                </a>
+                <!-- slide 4 -->
+                <a
+                  href="/cases.html#market"
+                  class="news__item swiper-slide !flex !h-auto flex-col border border-primary/20 rounded-2xl lg:rounded-[62px] p-3 lg:p-5 hover:bg-accent-secondary transition-all group cursor-pointer text-primary hover:text-primary"
+                >
+                  <img class="mb-3 lg:mb-5 w-full h-48 lg:h-[480px] object-cover rounded-xl lg:rounded-2xl" src="/assets/services/kucundianlanwuzihuishou/16fc10ef2518e3ed13ae5fa299e15da6.jpeg" alt="回收行情专区" />
+                  <div class="flex flex-col gap-2 lg:gap-4">
+                    <div>
+                      <span class="text-sm lg:text-3xl text-orange-500 font-medium">行情解读</span>
+                      <h3 class="text-lg lg:text-5xl font-bold mt-1 lg:mt-3">
+                        回收行情专区
+                      </h3>
+                      <p class="text-sm lg:text-3xl lg:leading-snug text-gray-500 mt-1 lg:mt-3">读懂回收价格的变化，卖得更明白</p>
+                    </div>
+                    <div class="flex items-center justify-between">
+                      <p class="text-base lg:text-3xl text-gray-400" id="date-4"></p>
+                      <span
+                        class="news__arrow inline-flex items-center justify-center flex-shrink-0 bg-accent-secondary w-8 h-8 lg:w-[52px] lg:h-[52px] rounded-full group-hover:bg-white transition-all"
+                      >
+                        <i
+                          class="ri-arrow-right-s-line text-lg lg:text-3xl text-primary pl-1"
+                        ></i>
+                      </span>
+                    </div>
+                  </div>
+                </a>
+
+                <!-- slide 5 -->
+                <a
+                  href="/cases.html#faq"
+                  class="news__item swiper-slide !flex !h-auto flex-col border border-primary/20 rounded-2xl lg:rounded-[62px] p-3 lg:p-5 hover:bg-accent-secondary transition-all group cursor-pointer text-primary hover:text-primary"
+                >
+                  <img class="mb-3 lg:mb-5 w-full h-48 lg:h-[480px] object-cover rounded-xl lg:rounded-2xl" src="/assets/services/feitonghuishou/4bdbbb3e51ed9e318a2b245833bb4e2c.jpeg" alt="常见问题专区" />
+                  <div class="flex flex-col gap-2 lg:gap-4">
+                    <div>
+                      <span class="text-sm lg:text-3xl text-teal-600 font-medium">客户问答</span>
+                      <h3 class="text-lg lg:text-5xl font-bold mt-1 lg:mt-3">
+                        常见问题专区
+                      </h3>
+                      <p class="text-sm lg:text-3xl lg:leading-snug text-gray-500 mt-1 lg:mt-3">回收前客户最常问的问题，一次说清楚</p>
+                    </div>
+                    <div class="flex items-center justify-between">
+                      <p class="text-base lg:text-3xl text-gray-400" id="date-5"></p>
+                      <span
+                        class="news__arrow inline-flex items-center justify-center flex-shrink-0 bg-accent-secondary w-8 h-8 lg:w-[52px] lg:h-[52px] rounded-full group-hover:bg-white transition-all"
+                      >
+                        <i
+                          class="ri-arrow-right-s-line text-lg lg:text-3xl text-primary pl-1"
+                        ></i>
+                      </span>
+                    </div>
+                  </div>
+                </a>
+
+            </div>
+          </div>
+          <!-- 轮播进度条 -->
+          <div class="news__controls flex items-center justify-center mt-3 lg:mt-12">
+            <div class="relative w-28 lg:w-[420px] h-1 lg:h-2.5 rounded-full bg-gray-200 overflow-hidden">
+              <span class="news__progress absolute inset-y-0 left-0 rounded-full bg-green-600 transition-all duration-500" style="width: 20%"></span>
+            </div>
           </div>
 
           <!-- 动态日期脚本 -->
@@ -622,6 +687,8 @@
             document.getElementById('date-1').textContent = formatDate(5);
             document.getElementById('date-2').textContent = formatDate(10);
             document.getElementById('date-3').textContent = formatDate(7);
+            document.getElementById('date-4').textContent = formatDate(5);
+            document.getElementById('date-5').textContent = formatDate(5);
           </script>
         </div>
       </section>

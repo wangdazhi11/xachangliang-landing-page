@@ -16,7 +16,7 @@ initSidebar();
 initScrollReveal();
 
 // swiper - 团队成员轮播（仅主页）
-const swiperEl = document.querySelector(".swiper");
+const swiperEl = document.querySelector(".testimonial__slider");
 if (swiperEl) {
   // 成员只有3张时，电脑端一屏3张会被锁定无法轮播，复制一份保证可循环
   const swiperWrapper = swiperEl.querySelector(".swiper-wrapper");
@@ -25,7 +25,7 @@ if (swiperEl) {
     originalSlides.forEach((slide) => swiperWrapper.appendChild(slide.cloneNode(true)));
   }
 
-  const swiper = new Swiper(".swiper", {
+  const swiper = new Swiper(swiperEl, {
     loop: true,
     modules: [Autoplay],
     autoplay: {
@@ -63,7 +63,7 @@ if (swiperEl) {
 
   // 用户交互后5秒恢复自动播放
   let autoplayTimer = null;
-  const swiperContainer = document.querySelector(".swiper");
+  const swiperContainer = swiperEl;
   const resumeAutoplay = () => {
     clearTimeout(autoplayTimer);
     autoplayTimer = setTimeout(() => {
@@ -73,4 +73,41 @@ if (swiperEl) {
   swiperContainer.addEventListener("touchend", resumeAutoplay);
   swiperContainer.addEventListener("mouseup", resumeAutoplay);
   swiper.on("slideChange", resumeAutoplay);
+}
+
+// swiper - 新闻中心专区轮播（仅主页）：每隔几秒切换一张，进度条显示当前位置
+const newsSliderEl = document.querySelector(".news__slider");
+if (newsSliderEl) {
+  const newsSection = newsSliderEl.closest("section");
+  const progress = newsSection.querySelector(".news__progress");
+  const newsWrapper = newsSliderEl.querySelector(".swiper-wrapper");
+  const total = newsWrapper.children.length;
+  // 一屏显示 3 张，循环播放至少需要 6 张，不足时复制一份
+  if (total < 6) {
+    [...newsWrapper.children].forEach((slide) => newsWrapper.appendChild(slide.cloneNode(true)));
+  }
+
+  const newsSwiper = new Swiper(newsSliderEl, {
+    modules: [Autoplay],
+    loop: true,
+    speed: 1500,
+    slidesPerView: 3,
+    spaceBetween: 6,
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true,
+    },
+    breakpoints: {
+      960: {
+        spaceBetween: 16,
+      },
+    },
+  });
+
+  const updateProgress = () => {
+    progress.style.width = `${(((newsSwiper.realIndex % total) + 1) / total) * 100}%`;
+  };
+  newsSwiper.on("slideChange", updateProgress);
+  updateProgress();
 }
