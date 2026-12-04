@@ -122,174 +122,105 @@
                   <i class="ri-list-check-2 text-accent"></i>
                   <span>新闻栏目</span>
                 </h3>
-                <div class="grid grid-cols-3 lg:grid-cols-1 gap-2 lg:gap-4" id="news-tabs">
-                  <button type="button" data-tab="life" class="news-tab flex flex-col lg:flex-row items-center gap-1 lg:gap-4 rounded-xl lg:rounded-3xl px-1 py-2 lg:px-6 lg:py-6 text-xs lg:text-4xl font-bold text-primary bg-white/60 hover:bg-white transition-all">
-                    <i class="ri-heart-3-line text-lg lg:text-5xl"></i>
-                    <span>人生感悟专区</span>
+                <div class="grid grid-cols-6 lg:grid-cols-1 gap-2 lg:gap-4" id="news-tabs">
+                  <button type="button" data-tab="company" class="col-span-2 lg:col-span-1 news-tab flex flex-col lg:flex-row items-center gap-1 lg:gap-4 rounded-xl lg:rounded-3xl px-1 py-2 lg:px-6 lg:py-6 text-xs lg:text-4xl font-bold text-primary bg-white/60 hover:bg-white transition-all">
+                    <i class="ri-megaphone-line text-lg lg:text-5xl"></i>
+                    <span>公司动态专区</span>
                   </button>
-                  <button type="button" data-tab="knowledge" class="news-tab flex flex-col lg:flex-row items-center gap-1 lg:gap-4 rounded-xl lg:rounded-3xl px-1 py-2 lg:px-6 lg:py-6 text-xs lg:text-4xl font-bold text-primary bg-white/60 hover:bg-white transition-all">
-                    <i class="ri-lightbulb-line text-lg lg:text-5xl"></i>
-                    <span>生活常识专区</span>
-                  </button>
-                  <button type="button" data-tab="industry" class="news-tab flex flex-col lg:flex-row items-center gap-1 lg:gap-4 rounded-xl lg:rounded-3xl px-1 py-2 lg:px-6 lg:py-6 text-xs lg:text-4xl font-bold text-primary bg-white/60 hover:bg-white transition-all">
+                  <button type="button" data-tab="industry" class="col-span-2 lg:col-span-1 news-tab flex flex-col lg:flex-row items-center gap-1 lg:gap-4 rounded-xl lg:rounded-3xl px-1 py-2 lg:px-6 lg:py-6 text-xs lg:text-4xl font-bold text-primary bg-white/60 hover:bg-white transition-all">
                     <i class="ri-line-chart-line text-lg lg:text-5xl"></i>
                     <span>行业认知专区</span>
+                  </button>
+                  <button type="button" data-tab="life" class="col-span-2 lg:col-span-1 news-tab flex flex-col lg:flex-row items-center gap-1 lg:gap-4 rounded-xl lg:rounded-3xl px-1 py-2 lg:px-6 lg:py-6 text-xs lg:text-4xl font-bold text-primary bg-white/60 hover:bg-white transition-all">
+                    <i class="ri-heart-3-line text-lg lg:text-5xl"></i>
+                    <span>生活感悟专区</span>
+                  </button>
+                  <button type="button" data-tab="market" class="col-span-3 lg:col-span-1 news-tab flex flex-col lg:flex-row items-center gap-1 lg:gap-4 rounded-xl lg:rounded-3xl px-1 py-2 lg:px-6 lg:py-6 text-xs lg:text-4xl font-bold text-primary bg-white/60 hover:bg-white transition-all">
+                    <i class="ri-stock-line text-lg lg:text-5xl"></i>
+                    <span>回收行情专区</span>
+                  </button>
+                  <button type="button" data-tab="faq" class="col-span-3 lg:col-span-1 news-tab flex flex-col lg:flex-row items-center gap-1 lg:gap-4 rounded-xl lg:rounded-3xl px-1 py-2 lg:px-6 lg:py-6 text-xs lg:text-4xl font-bold text-primary bg-white/60 hover:bg-white transition-all">
+                    <i class="ri-question-answer-line text-lg lg:text-5xl"></i>
+                    <span>常见问题专区</span>
                   </button>
                 </div>
               </div>
             </aside>
             <!-- 右侧文章列表 -->
             <div class="flex-1 min-w-0">
-              <!-- 人生感悟专区 -->
-              <div class="news-panel" data-panel="life">
+              <!-- 公司动态专区 -->
+              <div class="news-panel" data-panel="company">
                 <div class="relative rounded-2xl lg:rounded-[40px] overflow-hidden mb-3 lg:mb-8">
-                  <img src="/assets/news/2e94c871f5e1a0c48d6ff22b5a4be4fc.jpg" alt="人生感悟专区" class="w-full h-28 lg:h-[360px] object-cover" />
+                  <img src="/assets/news/2e94c871f5e1a0c48d6ff22b5a4be4fc.jpg" alt="公司动态专区" class="w-full h-28 lg:h-[360px] object-cover" />
                   <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent flex flex-col justify-center px-4 lg:px-14">
-                    <span class="text-xs lg:text-3xl text-orange-300 font-medium">精选推荐</span>
-                    <h3 class="text-lg lg:text-6xl font-bold text-white mt-1 lg:mt-4">人生感悟专区</h3>
-                    <p class="text-xs lg:text-3xl text-white/90 mt-1 lg:mt-4">分享废旧物资回收的点滴感悟</p>
+                    <span class="text-xs lg:text-3xl text-orange-300 font-medium">公司新闻</span>
+                    <h3 class="text-lg lg:text-6xl font-bold text-white mt-1 lg:mt-4">公司动态专区</h3>
+                    <p class="text-xs lg:text-3xl text-white/90 mt-1 lg:mt-4">长亮商贸的最新消息与服务更新</p>
                   </div>
                 </div>
                 <div class="space-y-2 lg:space-y-6">
                   <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
                     <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
                       <div class="min-w-0">
-                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">从一卷旧电缆说起：干回收，先学会尊重每一件物资</h4>
-                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-29</p>
-                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">很多人觉得回收就是收破烂，可在我们眼里，每一卷旧电缆、每一台旧设备，都曾经在工地和厂房里出过力。</p>
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">微信咨询更方便：拍几张照片，先了解大概价格</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-30</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">不方便打电话的客户，可以直接扫码添加微信，把物资照片发给我们。</p>
                       </div>
                       <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
                         <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
                       </span>
                     </summary>
                     <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
-                        <p>入行这些年，我们见过刚拆下来还带着泥土的电缆，也见过保养得干干净净、只是被淘汰的机器。不管东西新旧，我们都认真分拣、如实估价，因为这背后是客户的心血。</p>
-                        <p>尊重物资，其实就是尊重客户。把每一件东西都当回事，生意才能做得长久。</p>
+                        <p>发照片时尽量拍清楚物资的整体堆放情况、局部细节和铭牌型号，再说明大概数量和所在位置。我们会根据照片先给一个参考范围，具体价格以上门查看和过秤为准。</p>
+                        <p>微信二维码在每个页面的底部，也可以点击页面右侧的微信图标查看。</p>
                     </div>
                   </details>
                   <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
                     <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
                       <div class="min-w-0">
-                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">诚信是回收人最值钱的“秤砣”</h4>
-                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-18</p>
-                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">回收这一行，秤准不准、价公不公道，客户心里都有一本账。</p>
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">拆除加回收一站式服务，厂房清场少跑腿</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-20</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">很多客户既要拆设备、拆钢结构，又要处理拆下来的物资，过去往往要找好几家。</p>
                       </div>
                       <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
                         <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
                       </span>
                     </summary>
                     <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
-                        <p>我们一直坚持当面过秤、当场结算，价格按当天行情说清楚，不玩“先高后低”的套路。有老客户说，跟我们合作最省心的地方就是不用盯着秤。</p>
-                        <p>口碑是一点点攒出来的，一次不实在，就可能失去一个长期的合作伙伴。</p>
+                        <p>长亮商贸有自己的施工队伍，可以承接厂房钢结构拆除、大型设备拆解，拆下来的物资直接分拣回收，拆除和回收一次谈好、一次完成。</p>
+                        <p>施工前我们会先到现场查看，和客户确认拆除范围、工期和安全要求，再安排人员和车辆进场。</p>
                     </div>
                   </details>
                   <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
                     <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
                       <div class="min-w-0">
-                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">凌晨的拆除现场：团队协作比力气更重要</h4>
-                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-06</p>
-                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">有些厂房为了不耽误生产，只能在夜里拆除设备，这种活最考验团队配合。</p>
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">年底清库高峰，全天24小时接受预约</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-08</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">年底是工厂、工地集中清库和盘点的时候，闲置物资往往比平时多。</p>
                       </div>
                       <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
                         <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
                       </span>
                     </summary>
                     <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
-                        <p>拆除前我们会先开碰头会，明确断电、吊装、切割、装车的先后顺序，每个人只做自己最熟练的那一环。安全员全程盯现场，任何一步不确认就不动手。</p>
-                        <p>活干得快不快，关键不在人多，而在配合顺不顺。</p>
+                        <p>为了方便客户安排时间，我们全天24小时接受电话和微信预约，可以按客户的时间上门估价。量大或需要拆除的项目，建议提前几天联系，方便我们安排车辆和人手。</p>
+                        <p>服务热线：13619222442。</p>
                     </div>
                   </details>
                   <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
                     <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
                       <div class="min-w-0">
-                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">变废为宝，是一件让人踏实的事</h4>
-                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-21</p>
-                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">一吨废铜重新冶炼，能少挖不少矿石；一台旧设备翻新，还能接着用好几年。</p>
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">坚持当面过秤、当场结算，让每一笔交易都清清楚楚</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-26</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">做回收最怕的就是价格说不清、结算拖着不给。</p>
                       </div>
                       <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
                         <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
                       </span>
                     </summary>
                     <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
-                        <p>回收的意义不只是赚钱。当看到拆下来的物资被分拣、打包，送去再利用，心里会觉得这份工作挺有价值。</p>
-                        <p>我们希望把这件事做得更规范、更专业，让更多企业愿意把闲置物资交给专业的人处理。</p>
-                    </div>
-                  </details>
-                </div>
-              </div>
-              <!-- 生活常识专区 -->
-              <div class="news-panel hidden" data-panel="knowledge">
-                <div class="relative rounded-2xl lg:rounded-[40px] overflow-hidden mb-3 lg:mb-8">
-                  <img src="/assets/news/5a2e06fdca602f799b24113e07217a1b.jpeg" alt="生活常识专区" class="w-full h-28 lg:h-[360px] object-cover" />
-                  <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent flex flex-col justify-center px-4 lg:px-14">
-                    <span class="text-xs lg:text-3xl text-green-300 font-medium">实用知识</span>
-                    <h3 class="text-lg lg:text-6xl font-bold text-white mt-1 lg:mt-4">生活常识专区</h3>
-                    <p class="text-xs lg:text-3xl text-white/90 mt-1 lg:mt-4">废旧物资回收生活中的实用技巧与小知识</p>
-                  </div>
-                </div>
-                <div class="space-y-2 lg:space-y-6">
-                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
-                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
-                      <div class="min-w-0">
-                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">家里的旧电线是铜还是铝？教你三招快速分辨</h4>
-                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-24</p>
-                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">铜线和铝线回收价格差别很大，卖之前先分清楚，心里更有底。</p>
-                      </div>
-                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
-                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
-                      </span>
-                    </summary>
-                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
-                        <p>第一看颜色：剥开外皮，铜芯是紫红色或金黄色，铝芯是银白色。第二掂重量：同样粗细和长度，铜线明显更沉。第三试软硬：铜线更柔韧，反复弯折不容易断，铝线弯几次就容易折断。</p>
-                        <p>如果还拿不准，可以拍照或者直接打电话给我们，师傅上门会帮您现场鉴定。</p>
-                    </div>
-                  </details>
-                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
-                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
-                      <div class="min-w-0">
-                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">工厂清库前，这几件事提前做好能多卖钱</h4>
-                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-12</p>
-                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">清库存、搬厂房时，物资怎么整理，直接影响估价的快慢和高低。</p>
-                      </div>
-                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
-                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
-                      </span>
-                    </summary>
-                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
-                        <p>一是分类堆放：铜、铝、铁、不锈钢分开放，电缆按型号粗细分开，能减少分拣工时。二是保留铭牌和型号：设备的铭牌、说明书、合格证尽量留着，方便判断能否二次利用。三是提前清点数量：有一份简单的清单，上门估价会更快更准。</p>
-                        <p>整理得越清楚，报价通常越有优势。</p>
-                    </div>
-                  </details>
-                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
-                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
-                      <div class="min-w-0">
-                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">旧空调、旧电机存放有讲究，别让它们越放越不值钱</h4>
-                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-30</p>
-                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">设备长期露天堆放，生锈进水后，回收价值会明显下降。</p>
-                      </div>
-                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
-                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
-                      </span>
-                    </summary>
-                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
-                        <p>旧空调、电机、变压器最好放在通风干燥的地方，地面垫高防潮，上面加盖防雨布。含油设备（如油浸式变压器）要防止漏油，必要时用托盘接住。</p>
-                        <p>如果短期内用不上，建议尽早处理，物资越新，价格越好。</p>
-                    </div>
-                  </details>
-                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
-                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
-                      <div class="min-w-0">
-                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">预约上门回收的流程，一篇说清楚</h4>
-                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-15</p>
-                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">第一次找回收公司，不知道流程？其实很简单。</p>
-                      </div>
-                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
-                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
-                      </span>
-                    </summary>
-                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
-                        <p>电话或微信联系我们，说明物资种类、大概数量和地址；我们安排师傅免费上门查看和估价；双方确认价格后，自带车辆和人员装车、过秤；最后当面结清款项。</p>
-                        <p>需要拆除的设备，我们的施工队可以一并处理，拆卸和回收一次完成。</p>
+                        <p>我们的做法很简单：上门免费估价，价格谈好后当面过秤，称完当场结清款项。整个过程客户都可以在旁边看着，有疑问随时提。</p>
+                        <p>同时，我们不会对外透露客户的任何信息，企业客户可以放心合作。</p>
                     </div>
                   </details>
                 </div>
@@ -367,6 +298,301 @@
                     <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
                         <p>用废铜、废铝等再生原料生产金属，比从矿石开始冶炼能明显减少能源消耗和排放。越来越多的企业开始重视闲置物资的规范处置，这也推动回收行业向更专业、更透明的方向发展。</p>
                         <p>长亮商贸也会持续规范流程，为客户提供更省心的回收服务。</p>
+                    </div>
+                  </details>
+                </div>
+              </div>
+              <!-- 生活感悟专区 -->
+              <div class="news-panel hidden" data-panel="life">
+                <div class="relative rounded-2xl lg:rounded-[40px] overflow-hidden mb-3 lg:mb-8">
+                  <img src="/assets/news/5a2e06fdca602f799b24113e07217a1b.jpeg" alt="生活感悟专区" class="w-full h-28 lg:h-[360px] object-cover" />
+                  <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent flex flex-col justify-center px-4 lg:px-14">
+                    <span class="text-xs lg:text-3xl text-green-300 font-medium">精选推荐</span>
+                    <h3 class="text-lg lg:text-6xl font-bold text-white mt-1 lg:mt-4">生活感悟专区</h3>
+                    <p class="text-xs lg:text-3xl text-white/90 mt-1 lg:mt-4">分享废旧物资回收路上的点滴感悟</p>
+                  </div>
+                </div>
+                <div class="space-y-2 lg:space-y-6">
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">从一卷旧电缆说起：干回收，先学会尊重每一件物资</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-29</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">很多人觉得回收就是收破烂，可在我们眼里，每一卷旧电缆、每一台旧设备，都曾经在工地和厂房里出过力。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>入行这些年，我们见过刚拆下来还带着泥土的电缆，也见过保养得干干净净、只是被淘汰的机器。不管东西新旧，我们都认真分拣、如实估价，因为这背后是客户的心血。</p>
+                        <p>尊重物资，其实就是尊重客户。把每一件东西都当回事，生意才能做得长久。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">诚信是回收人最值钱的“秤砣”</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-18</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">回收这一行，秤准不准、价公不公道，客户心里都有一本账。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>我们一直坚持当面过秤、当场结算，价格按当天行情说清楚，不玩“先高后低”的套路。有老客户说，跟我们合作最省心的地方就是不用盯着秤。</p>
+                        <p>口碑是一点点攒出来的，一次不实在，就可能失去一个长期的合作伙伴。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">凌晨的拆除现场：团队协作比力气更重要</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-06</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">有些厂房为了不耽误生产，只能在夜里拆除设备，这种活最考验团队配合。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>拆除前我们会先开碰头会，明确断电、吊装、切割、装车的先后顺序，每个人只做自己最熟练的那一环。安全员全程盯现场，任何一步不确认就不动手。</p>
+                        <p>活干得快不快，关键不在人多，而在配合顺不顺。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">变废为宝，是一件让人踏实的事</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-21</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">一吨废铜重新冶炼，能少挖不少矿石；一台旧设备翻新，还能接着用好几年。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>回收的意义不只是赚钱。当看到拆下来的物资被分拣、打包，送去再利用，心里会觉得这份工作挺有价值。</p>
+                        <p>我们希望把这件事做得更规范、更专业，让更多企业愿意把闲置物资交给专业的人处理。</p>
+                    </div>
+                  </details>
+                </div>
+              </div>
+              <!-- 回收行情专区 -->
+              <div class="news-panel hidden" data-panel="market">
+                <div class="relative rounded-2xl lg:rounded-[40px] overflow-hidden mb-3 lg:mb-8">
+                  <img src="/assets/services/kucundianlanwuzihuishou/16fc10ef2518e3ed13ae5fa299e15da6.jpeg" alt="回收行情专区" class="w-full h-28 lg:h-[360px] object-cover" />
+                  <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent flex flex-col justify-center px-4 lg:px-14">
+                    <span class="text-xs lg:text-3xl text-blue-300 font-medium">行情解读</span>
+                    <h3 class="text-lg lg:text-6xl font-bold text-white mt-1 lg:mt-4">回收行情专区</h3>
+                    <p class="text-xs lg:text-3xl text-white/90 mt-1 lg:mt-4">读懂回收价格的变化，卖得更明白</p>
+                  </div>
+                </div>
+                <div class="space-y-2 lg:space-y-6">
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">废铝价格怎么定？成色和杂质是关键</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-26</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">同样是废铝，价格可能差别很大，主要看成色和杂质。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>干净的铝型材、铝板、铝线通常价格较高；带有铁件、塑料、油污或者涂层的铝材，分拣和冶炼成本更高，价格就会低一些。废铝的报价一般也会参考当天的铝价行情。</p>
+                        <p>卖之前把铝材和其他杂料分开，去掉明显的铁件和塑料，往往能卖到更好的价格。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">201、304、316不锈钢，回收价格为什么不一样？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-14</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">不锈钢的牌号不同，含镍、铬等金属的量也不同，价格自然有差别。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>一般来说，316 不锈钢含镍量更高，价格高于 304；201 含镍量较低，价格相对便宜。不锈钢的回收价格也会随镍等原材料的行情变化。</p>
+                        <p>如果分不清牌号也没关系，我们上门时可以帮您现场检测和区分。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">年底和开春，回收行情一般有什么变化？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-02</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">年底清库存、开春开工，物资量和需求都会发生变化。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>年底很多工厂和工地集中清理闲置物资，市场上的废料会多一些；开春开工后，冶炼和加工企业对再生原料的需求会逐步回升。不过价格的主要依据仍然是当天的金属行情，不同年份的情况也不一样。</p>
+                        <p>想了解当天的回收价格，可以直接打电话或发微信询问。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">想卖个好价钱，什么时候卖最合适？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-18</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">很多客户想等价格涨了再卖，其实未必划算。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>金属行情有涨有跌，很难准确判断高点。物资长期堆放，还可能生锈、进水、被盗，或者占用仓库和场地，这些都是看不见的成本。</p>
+                        <p>我们的建议是：闲置物资尽早处理，卖之前多了解几次当天行情，量大的可以分批出售，价格心里更有底。</p>
+                    </div>
+                  </details>
+                </div>
+              </div>
+              <!-- 常见问题专区 -->
+              <div class="news-panel hidden" data-panel="faq">
+                <div class="relative rounded-2xl lg:rounded-[40px] overflow-hidden mb-3 lg:mb-8">
+                  <img src="/assets/services/feitonghuishou/4bdbbb3e51ed9e318a2b245833bb4e2c.jpeg" alt="常见问题专区" class="w-full h-28 lg:h-[360px] object-cover" />
+                  <div class="absolute inset-0 bg-gradient-to-r from-black/60 to-transparent flex flex-col justify-center px-4 lg:px-14">
+                    <span class="text-xs lg:text-3xl text-green-300 font-medium">客户问答</span>
+                    <h3 class="text-lg lg:text-6xl font-bold text-white mt-1 lg:mt-4">常见问题专区</h3>
+                    <p class="text-xs lg:text-3xl text-white/90 mt-1 lg:mt-4">回收前客户最常问的问题，一次说清楚</p>
+                  </div>
+                </div>
+                <div class="space-y-2 lg:space-y-6">
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">预约上门回收的流程是怎样的？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-15</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">第一次找回收公司，不知道流程？其实很简单。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>电话或微信联系我们，说明物资种类、大概数量和地址；我们安排师傅免费上门查看和估价；双方确认价格后，自带车辆和人员装车、过秤；最后当面结清款项。</p>
+                        <p>需要拆除的设备，我们的施工队可以一并处理，拆卸和回收一次完成。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">东西不多，也能上门回收吗？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-28</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">量大量小都可以先联系我们，我们会根据物资种类和位置安排。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>物资比较多、或者需要拆除的，我们会安排车辆和人员上门。数量较少的，可以约在我们附近有业务的时候顺路上门，也可以送到我们的场地。</p>
+                        <p>具体怎么安排，打个电话说一下物资种类、数量和地址，我们会给您一个合适的方案。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">上门估价要收费吗？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-16</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">上门查看和估价都是免费的，不卖也没关系。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>我们会先在现场查看物资的种类、成色和数量，按当天行情给出报价。客户觉得合适再交易，觉得不合适也不收任何费用。</p>
+                        <p>为了报价更准，可以提前把物资大致分类，并准备好设备的铭牌或型号信息。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">需要我们自己拆卸和搬运吗？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-05</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">不需要，装车、搬运都由我们负责。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>我们有自己的运输车辆和回收团队，上门后负责装车和运输。需要拆卸的设备或钢结构，我们的施工队可以一并处理，拆除和回收一次完成。</p>
+                        <p>如果现场有特殊要求，比如只能在夜间施工、不能影响生产，可以提前告诉我们，我们按您的时间安排。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">回收款怎么结算？什么时候能拿到钱？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-22</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">当面过秤，当场结清，不拖欠。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>物资装车前会当着客户的面过秤，重量和单价双方确认后，当场结清款项。</p>
+                        <p>大批量或分批清运的项目，结算方式可以提前沟通约定，确保双方都放心。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">卖之前需要提前准备什么？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-12</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">清库存、搬厂房时，物资怎么整理，直接影响估价的快慢和高低。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>一是分类堆放：铜、铝、铁、不锈钢分开放，电缆按型号粗细分开，能减少分拣工时。二是保留铭牌和型号：设备的铭牌、说明书、合格证尽量留着，方便判断能否二次利用。三是提前清点数量：有一份简单的清单，上门估价会更快更准。</p>
+                        <p>整理得越清楚，报价通常越有优势。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">旧电线是铜还是铝，怎么分辨？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-11-24</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">铜线和铝线回收价格差别很大，卖之前先分清楚，心里更有底。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>第一看颜色：剥开外皮，铜芯是紫红色或金黄色，铝芯是银白色。第二掂重量：同样粗细和长度，铜线明显更沉。第三试软硬：铜线更柔韧，反复弯折不容易断，铝线弯几次就容易折断。</p>
+                        <p>如果还拿不准，可以拍照或者直接打电话给我们，师傅上门会帮您现场鉴定。</p>
+                    </div>
+                  </details>
+                  <details class="news-article group bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] px-3 py-3 lg:px-10 lg:py-8 hover:bg-accent-secondary transition-all">
+                    <summary class="flex items-start justify-between gap-2 lg:gap-6 cursor-pointer list-none">
+                      <div class="min-w-0">
+                        <h4 class="text-sm lg:text-4xl font-bold text-primary leading-snug">暂时不卖的旧设备，应该怎么存放？</h4>
+                        <p class="text-xs lg:text-2xl text-gray-400 mt-1 lg:mt-3">2026-10-30</p>
+                        <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-3">设备长期露天堆放，生锈进水后，回收价值会明显下降。</p>
+                      </div>
+                      <span class="flex-shrink-0 w-6 h-6 lg:w-[52px] lg:h-[52px] rounded-full bg-accent-secondary flex items-center justify-center transition-transform duration-300 group-open:rotate-90">
+                        <i class="ri-arrow-right-s-line text-base lg:text-3xl text-primary leading-none"></i>
+                      </span>
+                    </summary>
+                    <div class="text-xs lg:text-3xl text-secondary leading-relaxed mt-2 lg:mt-6 pt-2 lg:pt-6 border-t border-primary/10 space-y-2 lg:space-y-4">
+                        <p>旧空调、电机、变压器最好放在通风干燥的地方，地面垫高防潮，上面加盖防雨布。含油设备（如油浸式变压器）要防止漏油，必要时用托盘接住。</p>
+                        <p>如果短期内用不上，建议尽早处理，物资越新，价格越好。</p>
                     </div>
                   </details>
                 </div>

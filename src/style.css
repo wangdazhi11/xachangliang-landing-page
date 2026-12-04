@@ -234,6 +234,13 @@ h6 {
   display: none;
 }
 
+/* 主页底部联系区块：电脑端按钮放大，与标题字号匹配 */
+@media (min-width: 1024px) {
+  .contact .contact__btn {
+    @apply h-[110px] px-14 text-4xl rounded-[28px] gap-4;
+  }
+}
+
 /* 电话号码保持白色，继承自.btn的text-white */
 
 /* 回到顶部按钮动画 */
