@@ -251,8 +251,8 @@
                 </div>
                 <div id="expand-btn" class="mt-0.5 lg:mt-4 text-center">
                   <button onclick="toggleServices()" class="text-primary font-medium hover:underline flex items-center justify-center gap-1 lg:gap-2 mx-auto text-[8px] lg:text-2xl">
-                    <span id="expand-text">收起</span>
-                    <i id="expand-icon" class="ri-arrow-up-s-line text-[8px] lg:text-2xl"></i>
+                    <span id="expand-text">查看更多</span>
+                    <i id="expand-icon" class="ri-arrow-down-s-line text-[8px] lg:text-2xl"></i>
                   </button>
                 </div>
               </div>
@@ -1191,7 +1191,8 @@
 
       let currentService = null;
       let currentImageIndex = 0;
-      let isExpanded = true;
+      // 默认收起，点击「查看更多」展开
+      let isExpanded = false;
       const COLLAPSED_COUNT = 11;
 
       function toggleServices() {
