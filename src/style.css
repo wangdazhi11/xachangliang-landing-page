@@ -24,7 +24,7 @@ html {
 
 @media (min-width: 1024px) {
   .scale-wrapper {
-    zoom: 70%;
+    zoom: 55%;
   }
 
   /* 为右侧侧边栏留出空间，防止内容覆盖 */
@@ -139,6 +139,81 @@ h6 {
   }
   .hero__text .artistic-subtitle {
     @apply mb-1 text-sm;
+  }
+}
+
+/* 主页移动端：hero文字放在轮播图左半边，避免遮挡整张图片 */
+@media (max-width: 767px) {
+  .hero--mobile-left .hero__content {
+    justify-content: flex-start;
+    padding-left: 12px;
+    padding-right: 0;
+  }
+  .hero--mobile-left .hero__text {
+    @apply w-1/2 max-w-none px-0 items-start text-left;
+  }
+  .hero--mobile-left .hero__text .artistic-title {
+    @apply mb-1 px-0 py-0 text-lg;
+  }
+  .hero--mobile-left .hero__text .artistic-subtitle {
+    @apply mb-2 px-0 text-xs leading-snug;
+  }
+  .hero--mobile-left .hero__text .btn {
+    @apply h-8 px-2 text-xs mx-0;
+  }
+}
+
+/* 主页移动端：新闻中心三列并排，三张卡片等宽等高 */
+@media (max-width: 767px) {
+  .news--mobile-3col > div {
+    @apply px-2;
+  }
+  .news--mobile-3col h2 {
+    @apply text-2xl;
+  }
+  .news--mobile-3col h2 + p {
+    @apply text-base;
+  }
+  .news--mobile-3col .news__grid {
+    @apply grid-cols-3 gap-1.5;
+  }
+  .news--mobile-3col .news__item {
+    @apply min-w-0 p-1.5 rounded-xl;
+  }
+  .news--mobile-3col .news__item img {
+    @apply h-28 mb-2 rounded-lg;
+  }
+  /* 文字区撑满卡片，日期行统一贴底 */
+  .news--mobile-3col .news__item > div {
+    @apply flex-1 gap-2;
+  }
+  .news--mobile-3col .news__item > div > div:last-child {
+    @apply mt-auto;
+  }
+  .news--mobile-3col .news__item span {
+    @apply text-sm;
+  }
+  .news--mobile-3col .news__item h3 {
+    @apply text-base leading-snug whitespace-nowrap overflow-hidden text-ellipsis;
+  }
+  /* 简介固定三行高度，超出省略 */
+  .news--mobile-3col .news__item h3 + p {
+    @apply text-sm leading-snug;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    min-height: calc(1.375em * 3);
+  }
+  .news--mobile-3col .news__item [id^="date-"] {
+    @apply text-xs;
+  }
+  /* 箭头在圆形按钮内水平垂直居中 */
+  .news--mobile-3col .news__item button {
+    @apply w-6 h-6 flex-shrink-0 flex items-center justify-center p-0;
+  }
+  .news--mobile-3col .news__item button i {
+    @apply text-base leading-none pl-0;
   }
 }
 
