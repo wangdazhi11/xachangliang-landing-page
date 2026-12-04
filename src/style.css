@@ -209,10 +209,10 @@ h6 {
     @apply text-xs;
   }
   /* 箭头在圆形按钮内水平垂直居中 */
-  .news--mobile-3col .news__item button {
+  .news--mobile-3col .news__item .news__arrow {
     @apply w-6 h-6 flex-shrink-0 flex items-center justify-center p-0;
   }
-  .news--mobile-3col .news__item button i {
+  .news--mobile-3col .news__item .news__arrow i {
     @apply text-base leading-none pl-0;
   }
 }
@@ -222,6 +222,16 @@ h6 {
   .contact-page .contact-page__btn {
     @apply h-[110px] text-4xl rounded-[28px];
   }
+}
+
+/* 新闻中心页：左侧栏目选中状态 */
+.news-tab--active {
+  @apply bg-white text-green-600 shadow-lg;
+}
+
+/* 新闻中心页：隐藏文章折叠的默认三角（Safari） */
+.news-article summary::-webkit-details-marker {
+  display: none;
 }
 
 /* 电话号码保持白色，继承自.btn的text-white */
