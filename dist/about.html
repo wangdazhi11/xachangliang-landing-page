@@ -8,9 +8,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="./fonts/remixicon.min.css" />
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/copy-phone-CMLSCYTk.js"></script>
-    <script type="module" crossorigin src="./assets/subpage-28qRC9rC.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/copy-phone-DKn2l536.css">
+    <script type="module" crossorigin src="./assets/copy-phone-cgDikrGL.js"></script>
+    <script type="module" crossorigin src="./assets/subpage-DHkSAAs0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/copy-phone-CWGxt1vO.css">
   </head>
   <body class="bg-gray-100" data-page="about">
     <!-- 右侧固定图标 -->
@@ -53,19 +53,19 @@
             <a href="tel:13619222442" class="flex xl:hidden items-center gap-1 border-l-2 border-accent pl-2">
               <img src="./assets/phone-CEijv-aY.jpeg" alt="phone" class="w-3 h-3 lg:w-4 lg:h-4 object-contain" />
               <div class="flex flex-col">
-                <span class="text-[8px] lg:text-xs text-primary">服务热线</span>
+                <span class="text-[8px] lg:text-xs text-primary">官网服务热线</span>
                 <span class="text-xs lg:text-sm font-bold text-blue-600">13619222442</span>
               </div>
             </a>
             <div class="hidden xl:flex items-center gap-8">
               <div class="flex flex-col">
                 <h3 class="text-lg font-primary text-primary leading-tight whitespace-nowrap">专业废旧物资回收公司</h3>
-                <p class="text-sm text-secondary font-secondary whitespace-nowrap">主营：物资回收、废品回收、二手机械设备回收</p>
+                <p class="text-sm text-secondary font-secondary whitespace-nowrap">主营：电缆回二手机械设备回收</p>
               </div>
               <div class="flex items-center gap-2 border-l-2 border-accent pl-4">
                 <img src="./assets/phone-CEijv-aY.jpeg" alt="phone" class="w-6 h-6 object-contain" />
                 <div class="flex flex-col">
-                  <span class="text-sm text-primary font-secondary">服务热线</span>
+                  <span class="text-sm text-primary font-secondary">官网服务热线</span>
                   <span class="text-lg font-bold text-blue-600 font-secondary">13619222442</span>
                 </div>
               </div>
@@ -80,7 +80,7 @@
             <li><a class="text-lg lg:text-base p-4 hover:text-primary" href="/index.html" data-page="home">网站主页</a></li>
             <li><a class="text-lg lg:text-base p-4 hover:text-primary" href="/about.html" data-page="about">长亮简介</a></li>
             <li><a class="text-lg lg:text-base p-4 hover:text-primary" href="/projects.html" data-page="projects">回收项目</a></li>
-            <li><a class="text-lg lg:text-base p-4 hover:text-primary" href="/cases.html" data-page="cases">回收案例</a></li>
+            <li><a class="text-lg lg:text-base p-4 hover:text-primary" href="/cases.html" data-page="cases">新闻中心</a></li>
             <li><a class="text-lg lg:text-base p-4 hover:text-primary" href="/honors.html" data-page="honors">荣誉资质</a></li>
             <li><a class="text-lg lg:text-base p-4 hover:text-primary" href="/contact.html" data-page="contact">联系我们</a></li>
           </ul>
@@ -91,7 +91,7 @@
     <div class="scale-wrapper">
     <main class="main-wrapper">
     <!-- hero -->
-    <section id="home" class="hero relative z-20">
+    <section id="home" class="hero hero--mobile-left relative z-20">
       <div class="overflow-hidden">
         <div class="hero-slider flex transition-transform duration-800 ease-in-out">
           <img src="./assets/bg1-DcTt3HAI.png" alt="hero background" class="w-full flex-shrink-0 object-cover" />
@@ -99,7 +99,7 @@
           <img src="./assets/bg1-DcTt3HAI.png" alt="hero background" class="w-full flex-shrink-0 object-cover" />
         </div>
       </div>
-      <div class="absolute inset-0 container mx-auto flex items-center justify-center xl:justify-start">
+      <div class="hero__content absolute inset-0 container mx-auto flex items-center justify-center xl:justify-start">
         <div class="hero__text w-full max-w-[567px] px-4 flex flex-col items-center text-center xl:text-left lg:items-start xl:ml-10">
           <h1 class="artistic-title mb-3 lg:mb-8 px-3 lg:px-6 py-1 lg:py-4 text-2xl sm:text-4xl lg:text-7xl font-primary">专业资源回收</h1>
           <p class="artistic-subtitle mb-3 lg:mb-8 text-base lg:text-2xl font-secondary max-w-xl px-2">专门致力于物资废品回收、电器电缆回收、二手机械设备回收、空调回收等大型机械设备回收</p>
@@ -110,51 +110,288 @@
         </div>
       </div>
     </section>
-      <!-- about -->
-      <section class="about relative z-20 bg-blue-100">
-        <div class="max-w-[1400px] mx-auto px-4 lg:px-8 py-6 lg:py-8">
-          <div class="relative">
-            <div class="float-right ml-3 mb-2 w-32 xl:w-56 xl:max-w-[25%]">
-              <img src="./assets/gate-D2qTTsnX.png" alt="about_image" class="w-full h-auto" />
+    </main>
+    </div>
+    <!-- scale-wrapper结束 -->
+
+    <!-- 官网简介 - 放在scale-wrapper外，背景色可延伸至视口两端；样式与主页一致 -->
+    <section class="about relative z-20 bg-blue-100">
+      <!-- 电脑端宽度与缩放后的首屏等主内容区一致（1117px） -->
+      <div class="max-w-[1400px] xl:max-w-[1117px] mx-auto px-4 lg:px-8 xl:px-0 pt-4 pb-6 lg:pt-10 lg:pb-16 xl:py-10">
+        <!-- 手机端：图片浮动在右侧，文字环绕；电脑端：左文右图 -->
+        <div class="relative xl:flex xl:items-center xl:gap-12">
+          <div class="float-right ml-3 mb-2 w-32 xl:float-none xl:order-2 xl:m-0 xl:w-[34%] xl:flex-shrink-0">
+            <img src="./assets/gate-D2qTTsnX.png" alt="西安长亮商贸有限公司" class="w-full h-auto xl:h-[340px] xl:object-cover xl:object-top xl:rounded-[28px] xl:shadow-xl" />
+          </div>
+          <div class="xl:flex-1 xl:min-w-0">
+          <h2 class="text-2xl xl:text-4xl font-bold text-primary mb-3 xl:mb-5">官网简介</h2>
+          <!-- 基本信息：成立时间、联系方式 -->
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 xl:gap-x-10 text-sm xl:text-lg text-primary font-medium mb-3 xl:mb-5">
+            <span class="inline-flex items-center gap-1 xl:gap-2">
+              <i class="ri-calendar-line text-green-600"></i>
+              <span>西安长亮商贸有限公司成立2016年</span>
+            </span>
+            <span class="inline-flex items-center gap-1 xl:gap-2">
+              <i class="ri-phone-line text-green-600"></i>
+              <span>联系方式：王经理，<a href="tel:13619222442" class="text-sm xl:text-lg font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a></span>
+            </span>
+          </div>
+          <!-- 正文：首行缩进两字，加大行距 -->
+          <div class="text-sm xl:text-lg text-secondary leading-[1.85] xl:leading-[1.85] text-justify space-y-2 xl:space-y-3">
+            <p class="indent-[2em]">西安长亮商贸有限公司成立于2016年。简单来说，我们主要做三大块业务：废旧物资回收、工程拆除和各类物资买卖。</p>
+            <p class="indent-[2em]">我们在西安干这行很多年了，经验丰富。只要您有废旧电线电缆、铜铝不锈钢、稀缺金属，或者工厂淘汰下来的机电设备，我们都长期高价上门回收。此外，我们自己就有专业的施工队，不管您是需要拆厂房钢结构、拆卸大型机器，还是做室内外装修，我们都能帮您拆卸+回收一次搞定，省心省力。</p>
+            <p class="indent-[2em]">做生意，我们最讲究实在：免费上门估价，看好货直接当面结清，并且绝不泄露客户的任何信息。不管您是厂房要清空大批设备，还是库房里有少量积压，找我们准没错。长亮商贸干活利索，价格公道，期待跟您交个朋友，长期合作！</p>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 统计区块 - 外层背景通栏铺满页面两端，内容放进缩放包装器，电脑端大小与原来一致 -->
+    <div class="stats-band relative z-20 bg-accent-secondary">
+    <div class="scale-wrapper">
+    <!-- 不裁切溢出：否则渐入动画开始时统计数字被推出容器，滚动到这里也不会显示 -->
+    <main class="main-wrapper !bg-transparent !overflow-visible">
+
+      <!-- stats -->
+      <section
+        class="stats relative z-20 bg-accent-secondary py-5 lg:py-16"
+      >
+        <div class="w-full px-3 lg:px-12">
+          <!-- grid -->
+          <div class="grid grid-cols-4 gap-1 lg:gap-0">
+            <!-- grid item 1 -->
+            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
+              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">10</h3>
+              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">年行业经验</p>
             </div>
-            <h2 class="text-2xl xl:text-4xl font-bold text-primary">About us</h2>
-            <h3 class="text-base xl:text-xl font-bold text-primary mb-2">公司简介</h3>
-            <div class="text-sm xl:text-lg text-secondary leading-relaxed text-left">
-              <p class="mb-2">西安长亮商贸有限公司成立于2016年。简单来说，我们主要做三大块业务：废旧物资回收、工程拆除和各类物资买卖。</p>
-              <p class="mb-2">我们在西安干这行很多年了，经验丰富。只要您有废旧电线电缆、铜铝不锈钢、稀缺金属，或者工厂淘汰下来的机电设备，我们都长期高价上门回收。此外，我们自己就有专业的施工队，不管您是需要拆厂房钢结构、拆卸大型机器，还是做室内外装修，我们都能帮您拆卸+回收一次搞定，省心省力。</p>
-              <p>做生意，我们最讲究实在：免费上门估价，看好货直接当面结清，并且绝不泄露客户的任何信息。不管您是厂房要清空大批设备，还是库房里有少量积压，找我们准没错。长亮商贸干活利索，价格公道，期待跟您交个朋友，长期合作！</p>
+
+            <!-- grid item 2-->
+            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
+              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">100+</h3>
+              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">完成项目</p>
+            </div>
+
+            <!-- grid item 3-->
+            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
+              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">1000+</h3>
+              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">满意客户</p>
+            </div>
+
+            <!-- grid item 4-->
+            <div class="stats__item text-center flex flex-col items-center justify-center">
+              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">100%</h3>
+              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">资历合规</p>
             </div>
           </div>
         </div>
       </section>
+
+    </main>
+    </div>
+    </div>
+
+    <!-- 新的scale-wrapper开始 -->
+    <div class="scale-wrapper">
+    <main class="main-wrapper">
+
+      <!-- 核心业务 -->
+      <section class="about-business relative z-20 py-6 lg:py-16">
+        <div class="w-full px-3 lg:px-12">
+          <div class="text-center mb-4 lg:mb-14">
+            <h2 class="text-xl lg:text-5xl font-bold text-primary">核心业务</h2>
+            <p class="text-sm lg:text-3xl text-gray-500 mt-1 lg:mt-4">回收、拆除、买卖三大业务，一个电话全部搞定：<a href="tel:13619222442" class="text-sm lg:text-3xl font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a></p>
+          </div>
+          <div class="grid grid-cols-3 gap-2 lg:gap-8">
+            <div class="bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-2 lg:p-10 text-center hover:bg-accent-secondary transition-all">
+              <div class="w-10 h-10 lg:w-32 lg:h-32 mx-auto rounded-full bg-green-50 flex items-center justify-center">
+                <i class="ri-recycle-line text-2xl lg:text-7xl text-green-600"></i>
+              </div>
+              <h3 class="text-sm lg:text-5xl font-bold text-primary mt-2 lg:mt-6">废旧物资回收</h3>
+              <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-4">电线电缆、铜铝不锈钢、稀有金属及机电设备，长期高价上门回收</p>
+            </div>
+            <div class="bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-2 lg:p-10 text-center hover:bg-accent-secondary transition-all">
+              <div class="w-10 h-10 lg:w-32 lg:h-32 mx-auto rounded-full bg-green-50 flex items-center justify-center">
+                <i class="ri-hammer-line text-2xl lg:text-7xl text-green-600"></i>
+              </div>
+              <h3 class="text-sm lg:text-5xl font-bold text-primary mt-2 lg:mt-6">工程拆除</h3>
+              <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-4">厂房钢结构、大型设备拆除，自有施工队，拆除加回收一站式完成</p>
+            </div>
+            <div class="bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-2 lg:p-10 text-center hover:bg-accent-secondary transition-all">
+              <div class="w-10 h-10 lg:w-32 lg:h-32 mx-auto rounded-full bg-green-50 flex items-center justify-center">
+                <i class="ri-exchange-line text-2xl lg:text-7xl text-green-600"></i>
+              </div>
+              <h3 class="text-sm lg:text-5xl font-bold text-primary mt-2 lg:mt-6">物资买卖</h3>
+              <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-4">二手设备、库存物资、闲置材料的买卖与对接</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 服务团队 -->
+      <section class="about-team relative z-20 py-6 lg:py-16 bg-accent-secondary">
+        <div class="w-full px-3 lg:px-12">
+          <div class="text-center mb-4 lg:mb-14">
+            <h2 class="text-xl lg:text-5xl font-bold text-primary">服务团队</h2>
+            <p class="text-sm lg:text-3xl text-gray-500 mt-1 lg:mt-4">专业回收团队，一对一对接大宗物资处置项目，服务热线：<a href="tel:13619222442" class="text-sm lg:text-3xl font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a></p>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 lg:gap-8">
+            <div class="bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-4 lg:p-10 flex flex-col">
+              <div class="flex items-center gap-3 lg:gap-6">
+                <img src="./assets/wangguodong-BKkOn_7M.png" alt="王经理" class="w-16 h-16 lg:w-36 lg:h-36 rounded-full object-cover flex-shrink-0 ring-4 ring-green-50" />
+                <div class="min-w-0">
+                  <h3 class="text-lg lg:text-5xl font-bold text-primary">王经理</h3>
+                  <span class="inline-block mt-1 lg:mt-3 rounded-full bg-green-50 text-green-700 text-xs lg:text-2xl font-medium px-2 py-0.5 lg:px-5 lg:py-1.5">回收专员</span>
+                </div>
+              </div>
+              <p class="flex-1 text-sm lg:text-3xl text-gray-500 leading-relaxed mt-3 lg:mt-8">从业多年，精通废铜、废铝、电缆估价，诚信实在，上门快捷，做事靠谱利落。</p>
+              <p class="mt-2 lg:mt-6 inline-flex items-center gap-1 lg:gap-3 text-sm lg:text-3xl text-primary font-medium">
+                <i class="ri-phone-line text-green-600"></i>
+                <span>联系电话：<a href="tel:13619222442" class="text-sm lg:text-3xl font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a></span>
+              </p>
+              <a href="tel:13619222442" class="mt-3 lg:mt-8 inline-flex items-center justify-center gap-1 lg:gap-3 rounded-full bg-green-600 hover:bg-green-700 text-white hover:text-white text-sm lg:text-3xl font-bold py-2 lg:py-5 transition-all">
+                <i class="ri-phone-fill"></i>
+                <span>点击拨打业务电话</span>
+              </a>
+            </div>
+            <div class="bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-4 lg:p-10 flex flex-col">
+              <div class="flex items-center gap-3 lg:gap-6">
+                <img src="./assets/sudiantao-D_y7nbUY.png" alt="苏经理" class="w-16 h-16 lg:w-36 lg:h-36 rounded-full object-cover flex-shrink-0 ring-4 ring-green-50" />
+                <div class="min-w-0">
+                  <h3 class="text-lg lg:text-5xl font-bold text-primary">苏经理</h3>
+                  <span class="inline-block mt-1 lg:mt-3 rounded-full bg-green-50 text-green-700 text-xs lg:text-2xl font-medium px-2 py-0.5 lg:px-5 lg:py-1.5">回收专员</span>
+                </div>
+              </div>
+              <p class="flex-1 text-sm lg:text-3xl text-gray-500 leading-relaxed mt-3 lg:mt-8">专注大宗物资装卸运输，执行力强，效率出众，高效完成各类回收作业。</p>
+              <p class="mt-2 lg:mt-6 inline-flex items-center gap-1 lg:gap-3 text-sm lg:text-3xl text-primary font-medium">
+                <i class="ri-phone-line text-green-600"></i>
+                <span>联系电话：<a href="tel:13649298476" class="text-sm lg:text-3xl font-bold text-blue-600 hover:text-blue-600 hover:underline">13649298476</a></span>
+              </p>
+              <a href="tel:13649298476" class="mt-3 lg:mt-8 inline-flex items-center justify-center gap-1 lg:gap-3 rounded-full bg-green-600 hover:bg-green-700 text-white hover:text-white text-sm lg:text-3xl font-bold py-2 lg:py-5 transition-all">
+                <i class="ri-phone-fill"></i>
+                <span>点击拨打业务电话</span>
+              </a>
+            </div>
+            <div class="bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-4 lg:p-10 flex flex-col">
+              <div class="flex items-center gap-3 lg:gap-6">
+                <img src="./assets/wangdazhi-PMbx5ZDP.png" alt="王经理" class="w-16 h-16 lg:w-36 lg:h-36 rounded-full object-cover flex-shrink-0 ring-4 ring-green-50" />
+                <div class="min-w-0">
+                  <h3 class="text-lg lg:text-5xl font-bold text-primary">王经理</h3>
+                  <span class="inline-block mt-1 lg:mt-3 rounded-full bg-green-50 text-green-700 text-xs lg:text-2xl font-medium px-2 py-0.5 lg:px-5 lg:py-1.5">回收专员</span>
+                </div>
+              </div>
+              <p class="flex-1 text-sm lg:text-3xl text-gray-500 leading-relaxed mt-3 lg:mt-8">熟知本地回收价格走势，报价透明公正，诚心对接大小货源客户。</p>
+              <p class="mt-2 lg:mt-6 inline-flex items-center gap-1 lg:gap-3 text-sm lg:text-3xl text-primary font-medium">
+                <i class="ri-phone-line text-green-600"></i>
+                <span>联系电话：<a href="tel:13619222442" class="text-sm lg:text-3xl font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a></span>
+              </p>
+              <a href="tel:13619222442" class="mt-3 lg:mt-8 inline-flex items-center justify-center gap-1 lg:gap-3 rounded-full bg-green-600 hover:bg-green-700 text-white hover:text-white text-sm lg:text-3xl font-bold py-2 lg:py-5 transition-all">
+                <i class="ri-phone-fill"></i>
+                <span>点击拨打业务电话</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 服务流程 -->
+      <section class="about-process relative z-20 py-6 lg:py-16">
+        <div class="w-full px-3 lg:px-12">
+          <div class="text-center mb-4 lg:mb-14">
+            <h2 class="text-xl lg:text-5xl font-bold text-primary">服务流程</h2>
+            <p class="text-sm lg:text-3xl text-gray-500 mt-1 lg:mt-4">规范化、专业化的大宗物资处置流程，项目咨询：<a href="tel:13619222442" class="text-sm lg:text-3xl font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a></p>
+          </div>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 lg:gap-8">
+            <div class="relative bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-3 lg:p-10 text-center">
+              <span class="absolute top-2 left-3 lg:top-6 lg:left-8 text-base lg:text-5xl font-bold text-green-600/30">01</span>
+              <div class="w-10 h-10 lg:w-28 lg:h-28 mx-auto rounded-full bg-green-600 flex items-center justify-center">
+                <i class="ri-customer-service-2-line text-xl lg:text-6xl text-white"></i>
+              </div>
+              <h3 class="text-sm lg:text-4xl font-bold text-primary mt-2 lg:mt-6">电话预约</h3>
+              <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-4">拨打 <a href="tel:13619222442" class="text-xs lg:text-3xl font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a>，专属顾问一对一对接项目需求</p>
+            </div>
+            <div class="relative bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-3 lg:p-10 text-center">
+              <span class="absolute top-2 left-3 lg:top-6 lg:left-8 text-base lg:text-5xl font-bold text-green-600/30">02</span>
+              <div class="w-10 h-10 lg:w-28 lg:h-28 mx-auto rounded-full bg-green-600 flex items-center justify-center">
+                <i class="ri-funds-line text-xl lg:text-6xl text-white"></i>
+              </div>
+              <h3 class="text-sm lg:text-4xl font-bold text-primary mt-2 lg:mt-6">量大从优</h3>
+              <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-4">承接大宗物资整体处置，规模越大报价越优</p>
+            </div>
+            <div class="relative bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-3 lg:p-10 text-center">
+              <span class="absolute top-2 left-3 lg:top-6 lg:left-8 text-base lg:text-5xl font-bold text-green-600/30">03</span>
+              <div class="w-10 h-10 lg:w-28 lg:h-28 mx-auto rounded-full bg-green-600 flex items-center justify-center">
+                <i class="ri-search-eye-line text-xl lg:text-6xl text-white"></i>
+              </div>
+              <h3 class="text-sm lg:text-4xl font-bold text-primary mt-2 lg:mt-6">上门看货</h3>
+              <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-4">专业团队实地勘查，核实物资品类与数量，制定处置方案</p>
+            </div>
+            <div class="relative bg-white border border-primary/20 rounded-2xl lg:rounded-[40px] p-3 lg:p-10 text-center">
+              <span class="absolute top-2 left-3 lg:top-6 lg:left-8 text-base lg:text-5xl font-bold text-green-600/30">04</span>
+              <div class="w-10 h-10 lg:w-28 lg:h-28 mx-auto rounded-full bg-green-600 flex items-center justify-center">
+                <i class="ri-truck-line text-xl lg:text-6xl text-white"></i>
+              </div>
+              <h3 class="text-sm lg:text-4xl font-bold text-primary mt-2 lg:mt-6">装车清运</h3>
+              <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-4">自有车辆与施工队伍统一调度，按期完成装运与场地清理</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 底部拨号引导 -->
+      <section class="about-page relative z-20 pb-2 lg:pb-6">
+        <div class="w-full px-3 lg:px-12">
+          <div class="bg-accent-secondary rounded-2xl lg:rounded-[40px] px-4 py-5 lg:px-16 lg:py-14 text-center">
+            <h3 class="text-lg lg:text-5xl font-bold text-primary">有大宗物资需要处置？</h3>
+            <p class="text-xs lg:text-3xl text-gray-500 leading-snug mt-1 lg:mt-4">承接各类废旧物资招投标及整体处置项目，业务热线：<a href="tel:13619222442" class="text-xs lg:text-3xl font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a></p>
+            <div class="flex flex-col lg:flex-row items-center justify-center gap-2 lg:gap-8 mt-3 lg:mt-10">
+              <a href="tel:13619222442" class="about-page__btn btn btn-primary inline-flex justify-center">
+                <i class="ri-phone-line text-accent"></i>
+                <span>点击拨打业务电话</span>
+              </a>
+              <a href="/projects.html" class="about-page__btn btn btn-accent inline-flex justify-center">
+                <span>查看回收项目</span>
+                <i class="ri-arrow-right-line text-primary"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
     <!-- footer -->
     <footer class="footer mt-[40px] xl:mt-[80px] relative z-20">
       <div class="container mx-auto px-0">
         <div class="flex flex-row flex-wrap justify-center gap-4 mb-6 xl:flex-nowrap xl:gap-[100px] xl:justify-center xl:mb-[80px]">
+          <!-- pages -->
           <div class="footer__item">
-            <h3 class="text-xs xl:text-[25px] mb-1 xl:mb-3 font-bold">快速导航</h3>
-            <div class="flex flex-col gap-1 xl:gap-4">
-              <a class="xl:text-[20px]" href="/about.html">长亮简介</a>
-              <a class="xl:text-[20px]" href="/projects.html">回收项目</a>
-              <a class="xl:text-[20px]" href="/cases.html">回收案例</a>
-              <a class="xl:text-[20px]" href="/honors.html">荣誉资质</a>
+            <h3 class="text-xs xl:text-[32px] mb-1 xl:mb-4 font-bold">快速导航</h3>
+            <div class="flex flex-col gap-1 xl:gap-5">
+              <a class="xl:text-[26px]" href="/about.html">长亮简介</a>
+              <a class="xl:text-[26px]" href="/projects.html">回收项目</a>
+              <a class="xl:text-[26px]" href="/cases.html">新闻中心</a>
+              <a class="xl:text-[26px]" href="/honors.html">荣誉资质</a>
             </div>
           </div>
+
+          <!-- contact -->
           <div class="footer__item">
-            <h3 class="text-xs xl:text-[25px] mb-1 xl:mb-3 font-bold">联系</h3>
-            <div class="flex flex-col gap-1.5 xl:gap-2">
-              <p class="xl:text-[22px]">业务对接：王先生</p>
-              <p class="xl:text-[22px]">咨询热线：13619222442</p>
-              <p class="xl:text-[22px]">公司地址：西安市未央区阳光北郡1号</p>
+            <h3 class="text-xs xl:text-[32px] mb-1 xl:mb-4 font-bold">联系方式</h3>
+            <div class="flex flex-col gap-1 xl:gap-3">
+              <p class="xl:text-[28px]">业务对接：王经理</p>
+              <p class="xl:text-[28px]">咨询热线：13619222442</p>
+              <p class="xl:text-[28px]">公司地址：西安市未央区阳光北郡1号</p>
             </div>
           </div>
+          <!-- wechat -->
           <div class="footer__item">
-            <h3 class="text-xs xl:text-[25px] mb-1 xl:mb-3 font-bold">扫一扫关注微信</h3>
-            <img src="./assets/vx-BKo4-ZWk.png" alt="微信二维码" class="w-16 xl:w-32 h-auto object-contain mx-auto xl:mx-0" />
+            <h3 class="text-xs xl:text-[32px] mb-1 xl:mb-4 font-bold">扫一扫关注微信</h3>
+            <img src="./assets/vx-BKo4-ZWk.png" alt="微信二维码" class="w-16 xl:w-40 h-auto object-contain mx-auto xl:mx-0" />
           </div>
         </div>
       </div>
-      <p class="footer_copyright text-center text-[10px] xl:text-lg py-4 xl:py-6 bg-white xl:border-t">
+      <p
+        class="footer_copyright text-center text-[10px] xl:text-xl py-4 xl:py-6 bg-white xl:border-t"
+      >
         Copyright &copy; 西安长亮商贸有限公司 2026. 版权所有 | <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">陕ICP备2026012431号</a>
       </p>
     </footer>

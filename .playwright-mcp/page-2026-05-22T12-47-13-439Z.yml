@@ -148,21 +148,21 @@
         - generic [ref=e182]:
           - img "testimonial_image" [ref=e183]
           - generic [ref=e184]:
-            - heading "王国栋" [level=3] [ref=e185]
+            - heading "王经理" [level=3] [ref=e185]
             - generic [ref=e186]: 西安长亮商贸有限公司
         - paragraph [ref=e187]: 联系方式：13619222442。从业多年回收专员，精通废铜废铝电缆估价，诚信实在，上门快捷，做事靠谱利落。
       - generic [ref=e189]:
         - generic [ref=e190]:
           - img "testimonial_image" [ref=e191]
           - generic [ref=e192]:
-            - heading "苏电涛" [level=3] [ref=e193]
+            - heading "苏经理" [level=3] [ref=e193]
             - generic [ref=e194]: 西安长亮商贸有限公司
         - paragraph [ref=e195]: 联系方式：13649298476。一线清运主管，专注物资装卸运输，执行力强，效率出众，高效完成各类回收作业。
       - generic [ref=e197]:
         - generic [ref=e198]:
           - img "testimonial_image" [ref=e199]
           - generic [ref=e200]:
-            - heading "王大志" [level=3] [ref=e201]
+            - heading "王经理" [level=3] [ref=e201]
             - generic [ref=e202]: 西安长亮商贸有限公司
         - paragraph [ref=e203]: 联系方式：13619222442。市场行情专员，熟知本地回收价格走势，报价透明公正，诚心对接大小货源客户。
   - main [ref=e205]:
@@ -296,7 +296,7 @@
         - generic [ref=e333]:
           - heading "联系方式" [level=3] [ref=e334]
           - generic [ref=e335]:
-            - paragraph [ref=e336]: 业务对接：王先生
+            - paragraph [ref=e336]: 业务对接：王经理
             - paragraph [ref=e337]: 咨询热线：13619222442
             - paragraph [ref=e338]: 公司地址：西安市未央区阳光北郡1号
         - generic [ref=e339]:

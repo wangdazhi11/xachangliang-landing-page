@@ -94,28 +94,28 @@
           - generic [ref=e122]:
             - img "testimonial_image" [ref=e123]
             - generic [ref=e124]:
-              - heading "王国栋" [level=3] [ref=e125]
+              - heading "王经理" [level=3] [ref=e125]
               - generic [ref=e126]: 西安长亮商贸有限公司
           - paragraph [ref=e127]: 请您相信我的专业，联系方式：13619222442
         - generic [ref=e129]:
           - generic [ref=e130]:
             - img "testimonial_image" [ref=e131]
             - generic [ref=e132]:
-              - heading "苏电涛" [level=3] [ref=e133]
+              - heading "苏经理" [level=3] [ref=e133]
               - generic [ref=e134]: 西安长亮商贸有限公司
           - paragraph [ref=e135]: 请您相信我的专业，13649298476
         - generic [ref=e137]:
           - generic [ref=e138]:
             - img "testimonial_image" [ref=e139]
             - generic [ref=e140]:
-              - heading "王大志" [level=3] [ref=e141]
+              - heading "王经理" [level=3] [ref=e141]
               - generic [ref=e142]: 西安长亮商贸有限公司
           - paragraph [ref=e143]: 请您相信我的专业，15852064429
         - generic [ref=e145]:
           - generic [ref=e146]:
             - img "testimonial_image" [ref=e147]
             - generic [ref=e148]:
-              - heading "王大志" [level=3] [ref=e149]
+              - heading "王经理" [level=3] [ref=e149]
               - generic [ref=e150]: 西安长亮商贸有限公司
           - paragraph [ref=e151]: 请您相信我的专业，13619222442
     - generic [ref=e153]:
@@ -276,7 +276,7 @@
         - generic [ref=e311]:
           - heading "联系" [level=3] [ref=e312]
           - generic [ref=e313]:
-            - paragraph [ref=e314]: 业务对接：王先生
+            - paragraph [ref=e314]: 业务对接：王经理
             - paragraph [ref=e315]: 咨询热线：13619222442
             - paragraph [ref=e316]: 公司地址：西安市未央区阳光北郡1号
         - generic [ref=e317]:
