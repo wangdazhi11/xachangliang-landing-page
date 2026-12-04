@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["index.html", "src/**/*.{js,css}"],
+  content: ["./*.html", "src/**/*.{js,css}"],
   theme: {
     container: {
       padding: {

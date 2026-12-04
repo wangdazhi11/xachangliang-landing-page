@@ -217,6 +217,13 @@ h6 {
   }
 }
 
+/* 联系我们页：电脑端拨号按钮放大，与卡片字号匹配 */
+@media (min-width: 1024px) {
+  .contact-page .contact-page__btn {
+    @apply h-[110px] text-4xl rounded-[28px];
+  }
+}
+
 /* 电话号码保持白色，继承自.btn的text-white */
 
 /* 回到顶部按钮动画 */
