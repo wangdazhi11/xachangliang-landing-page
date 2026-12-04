@@ -71,7 +71,7 @@
             <a href="tel:13619222442" class="flex xl:hidden items-center gap-1 border-l-2 border-accent pl-2">
               <img src="/assets/phone.jpeg" alt="phone" class="w-3 h-3 lg:w-4 lg:h-4 object-contain" />
               <div class="flex flex-col">
-                <span class="text-[8px] lg:text-xs text-primary">服务热线</span>
+                <span class="text-[8px] lg:text-xs text-primary">官网服务热线</span>
                 <span class="text-xs lg:text-sm font-bold text-blue-600">13619222442</span>
               </div>
             </a>
@@ -86,7 +86,7 @@
               <div class="flex items-center gap-2 border-l-2 border-accent pl-4">
                 <img src="/assets/phone.jpeg" alt="phone" class="w-6 h-6 object-contain" />
                 <div class="flex flex-col">
-                  <span class="text-sm text-primary font-secondary">服务热线</span>
+                  <span class="text-sm text-primary font-secondary">官网服务热线</span>
                   <span class="text-lg font-bold text-blue-600 font-secondary">13619222442</span>
                 </div>
               </div>
@@ -299,13 +299,22 @@
           </div>
           <div class="xl:flex-1 xl:min-w-0">
           <!-- 标题 -->
-          <h2 class="text-2xl xl:text-4xl font-bold text-primary mb-3 xl:mb-4">官网简介</h2>
-          <!-- 文字 -->
-          <div class="text-sm xl:text-lg text-secondary leading-relaxed text-left">
-            <p class="mb-2">西安长亮商贸有限公司成立2016年</p>
-            <p class="mb-2">联系方式：王国栋，13619222442</p>
-            <p class="mb-2">我们深耕西安多年，经验扎实。长期高价上门回收废旧电线电缆、铜铝不锈钢、稀有金属及工厂淘汰机电设备。自有专业施工团队，厂房钢结构拆除、大型设备拆解均可承接，拆除加回收一站式完成，省心高效。</p>
-            <p>做生意，我们最讲究实在：免费上门评估，看货满意当场结算，严格为客户保密。长亮商贸干活利索，价格公道，期待跟您交个朋友，长期合作！</p>
+          <h2 class="text-2xl xl:text-4xl font-bold text-primary mb-3 xl:mb-5">官网简介</h2>
+          <!-- 基本信息：成立时间、联系方式 -->
+          <div class="flex flex-wrap items-center gap-x-4 gap-y-1 xl:gap-x-10 text-sm xl:text-lg text-primary font-medium mb-3 xl:mb-5">
+            <span class="inline-flex items-center gap-1 xl:gap-2">
+              <i class="ri-calendar-line text-green-600"></i>
+              <span>西安长亮商贸有限公司成立2016年</span>
+            </span>
+            <span class="inline-flex items-center gap-1 xl:gap-2">
+              <i class="ri-phone-line text-green-600"></i>
+              <span>联系方式：王国栋，<a href="tel:13619222442" class="text-sm xl:text-lg font-bold text-blue-600 hover:text-blue-600 hover:underline">13619222442</a></span>
+            </span>
+          </div>
+          <!-- 正文：首行缩进两字，加大行距 -->
+          <div class="text-sm xl:text-lg text-secondary leading-[1.85] xl:leading-[1.85] text-justify space-y-2 xl:space-y-3">
+            <p class="indent-[2em]">我们深耕西安多年，经验扎实。长期高价上门回收废旧电线电缆、铜铝不锈钢、稀有金属及工厂淘汰机电设备。自有专业施工团队，厂房钢结构拆除、大型设备拆解均可承接，拆除加回收一站式完成，省心高效。</p>
+            <p class="indent-[2em]">做生意，我们最讲究实在：免费上门评估，看货满意当场结算，严格为客户保密。长亮商贸干活利索，价格公道，期待跟您交个朋友，长期合作！</p>
           </div>
           </div>
         </div>
@@ -403,6 +412,50 @@
       </div>
     </section>
 
+    <!-- 统计区块 - 放在服务团队下方；外层背景通栏铺满页面两端，内容放进缩放包装器，电脑端大小与原来一致 -->
+    <div class="stats-band relative z-20 bg-accent-secondary">
+    <div class="scale-wrapper">
+    <!-- 不裁切溢出：否则渐入动画开始时统计数字被推出容器，滚动到这里也不会显示 -->
+    <main class="main-wrapper !bg-transparent !overflow-visible">
+
+      <!-- stats -->
+      <section
+        class="stats relative z-20 bg-accent-secondary py-5 lg:py-16"
+      >
+        <div class="w-full px-3 lg:px-12">
+          <!-- grid -->
+          <div class="grid grid-cols-4 gap-1 lg:gap-0">
+            <!-- grid item 1 -->
+            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
+              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">10</h3>
+              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">年行业经验</p>
+            </div>
+
+            <!-- grid item 2-->
+            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
+              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">100+</h3>
+              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">完成项目</p>
+            </div>
+
+            <!-- grid item 3-->
+            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
+              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">1000+</h3>
+              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">满意客户</p>
+            </div>
+
+            <!-- grid item 4-->
+            <div class="stats__item text-center flex flex-col items-center justify-center">
+              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">100%</h3>
+              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">资历合规</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    </div>
+    </div>
+
     <!-- 公司优势展示 -->
     <section class="company-features py-4 lg:py-10 relative z-20">
       <div class="max-w-[1200px] mx-auto px-4">
@@ -478,42 +531,8 @@
     <div class="scale-wrapper">
     <main class="main-wrapper">
 
-      <!-- stats -->
-      <section
-        class="stats relative z-20 bg-accent-secondary py-5 lg:py-16 mb-4 lg:mb-14"
-      >
-        <div class="w-full px-3 lg:px-12">
-          <!-- grid -->
-          <div class="grid grid-cols-4 gap-1 lg:gap-0">
-            <!-- grid item 1 -->
-            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
-              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">10</h3>
-              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">年行业经验</p>
-            </div>
-
-            <!-- grid item 2-->
-            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
-              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">100+</h3>
-              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">完成项目</p>
-            </div>
-
-            <!-- grid item 3-->
-            <div class="stats__item text-center lg:border-r lg:border-accent flex flex-col items-center justify-center">
-              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">1000+</h3>
-              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">满意客户</p>
-            </div>
-
-            <!-- grid item 4-->
-            <div class="stats__item text-center flex flex-col items-center justify-center">
-              <h3 class="text-2xl lg:text-8xl font-primary text-accent leading-none">100%</h3>
-              <p class="text-xs lg:text-3xl font-bold text-primary mt-1 lg:mt-4">资历合规</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- news -->
-      <section id="news" class="news news--mobile-3col mt-0 xl:mt-0 relative z-20 scroll-mt-[100px]">
+      <section id="news" class="news news--mobile-3col mt-0 xl:mt-0 pt-6 lg:pt-14 relative z-20 scroll-mt-[100px]">
         <div class="w-full px-4">
           <!-- text  -->
           <div class="w-full mx-auto text-center mb-8 lg:mb-[52px]">
