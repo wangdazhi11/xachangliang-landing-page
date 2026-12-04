@@ -288,7 +288,31 @@
     </div>
     <!-- scale-wrapper结束 -->
 
-    <!-- 公司成员 - 放在about us前面 -->
+    <!-- about - 放在scale-wrapper外，背景色可延伸至视口两端 -->
+    <section id="about" class="about relative z-20 scroll-mt-[100px] bg-blue-100">
+      <!-- 电脑端宽度与缩放后的首屏、新闻中心等主内容区一致（1117px） -->
+      <div class="max-w-[1400px] xl:max-w-[1117px] mx-auto px-4 lg:px-8 xl:px-0 pt-4 pb-6 lg:pt-10 lg:pb-16 xl:py-8">
+        <!-- 手机端：图片浮动在右侧，文字环绕；电脑端：左文右图 -->
+        <div class="relative xl:flex xl:items-center xl:gap-12">
+          <div class="float-right ml-3 mb-2 w-32 xl:float-none xl:order-2 xl:m-0 xl:w-[34%] xl:flex-shrink-0">
+            <img src="/assets/about/gate.png" alt="about_image" class="w-full h-auto xl:h-[280px] xl:object-cover xl:object-top xl:rounded-[28px] xl:shadow-xl" />
+          </div>
+          <div class="xl:flex-1 xl:min-w-0">
+          <!-- 标题 -->
+          <h2 class="text-2xl xl:text-4xl font-bold text-primary mb-3 xl:mb-4">官网简介</h2>
+          <!-- 文字 -->
+          <div class="text-sm xl:text-lg text-secondary leading-relaxed text-left">
+            <p class="mb-2">西安长亮商贸有限公司成立2016年</p>
+            <p class="mb-2">联系方式：王国栋，13619222442</p>
+            <p class="mb-2">我们深耕西安多年，经验扎实。长期高价上门回收废旧电线电缆、铜铝不锈钢、稀有金属及工厂淘汰机电设备。自有专业施工团队，厂房钢结构拆除、大型设备拆解均可承接，拆除加回收一站式完成，省心高效。</p>
+            <p>做生意，我们最讲究实在：免费上门评估，看货满意当场结算，严格为客户保密。长亮商贸干活利索，价格公道，期待跟您交个朋友，长期合作！</p>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 企业回收服务团队 - 放在官网简介下方、公司优势上方 -->
     <section
       id="testimonials"
       class="testimonial relative z-20 scroll-mt-[100px] mt-0 lg:mt-0"
@@ -382,30 +406,6 @@
       </div>
     </section>
 
-    <!-- about - 放在scale-wrapper外，背景色可延伸至视口两端 -->
-    <section id="about" class="about relative z-20 scroll-mt-[100px] bg-blue-100">
-      <!-- 电脑端宽度与缩放后的首屏、新闻中心等主内容区一致（1117px） -->
-      <div class="max-w-[1400px] xl:max-w-[1117px] mx-auto px-4 lg:px-8 xl:px-0 pt-4 pb-6 lg:pt-10 lg:pb-16 xl:py-8">
-        <!-- 手机端：图片浮动在右侧，文字环绕；电脑端：左文右图 -->
-        <div class="relative xl:flex xl:items-center xl:gap-12">
-          <div class="float-right ml-3 mb-2 w-32 xl:float-none xl:order-2 xl:m-0 xl:w-[34%] xl:flex-shrink-0">
-            <img src="/assets/about/gate.png" alt="about_image" class="w-full h-auto xl:h-[280px] xl:object-cover xl:object-top xl:rounded-[28px] xl:shadow-xl" />
-          </div>
-          <div class="xl:flex-1 xl:min-w-0">
-          <!-- 标题 -->
-          <h2 class="text-2xl xl:text-4xl font-bold text-primary mb-3 xl:mb-4">官网简介</h2>
-          <!-- 文字 -->
-          <div class="text-sm xl:text-lg text-secondary leading-relaxed text-left">
-            <p class="mb-2">西安长亮商贸有限公司成立2016年</p>
-            <p class="mb-2">联系方式：王国栋，13619222442</p>
-            <p class="mb-2">我们深耕西安多年，经验扎实。长期高价上门回收废旧电线电缆、铜铝不锈钢、稀有金属及工厂淘汰机电设备。自有专业施工团队，厂房钢结构拆除、大型设备拆解均可承接，拆除加回收一站式完成，省心高效。</p>
-            <p>做生意，我们最讲究实在：免费上门评估，看货满意当场结算，严格为客户保密。长亮商贸干活利索，价格公道，期待跟您交个朋友，长期合作！</p>
-          </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 公司优势展示 -->
     <section class="company-features py-4 lg:py-10 relative z-20">
       <div class="max-w-[1200px] mx-auto px-4">
@@ -413,8 +413,6 @@
         <div class="lg:hidden absolute left-8 top-0 bottom-0 w-[2px] bg-gray-300 z-0"></div>
         <!-- 桌面端中间竖线 -->
         <div class="hidden lg:block absolute left-1/2 top-0 bottom-0 w-[2px] bg-gray-300 -translate-x-1/2 z-0"></div>
-        <!-- 中轴线顶部三角形（仅桌面端） -->
-        <div class="hidden lg:block absolute left-1/2 top-0 -translate-x-1/2 z-[1]" style="width:0;height:0;border-left:50px solid transparent;border-right:50px solid transparent;border-top:60px solid #dbeafe;"></div>
 
         <!-- 第1组：图片左 文字右 -->
         <div class="feature-item grid grid-cols-1 lg:grid-cols-2 gap-2 lg:gap-0 mb-4 lg:mb-10 pl-14 lg:pl-0 relative">
