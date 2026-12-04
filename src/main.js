@@ -18,6 +18,13 @@ initScrollReveal();
 // swiper - 团队成员轮播（仅主页）
 const swiperEl = document.querySelector(".swiper");
 if (swiperEl) {
+  // 成员只有3张时，电脑端一屏3张会被锁定无法轮播，复制一份保证可循环
+  const swiperWrapper = swiperEl.querySelector(".swiper-wrapper");
+  const originalSlides = [...swiperWrapper.children];
+  if (originalSlides.length < 6) {
+    originalSlides.forEach((slide) => swiperWrapper.appendChild(slide.cloneNode(true)));
+  }
+
   const swiper = new Swiper(".swiper", {
     loop: true,
     modules: [Autoplay],
