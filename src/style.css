@@ -260,6 +260,13 @@ h6 {
   }
 }
 
+/* 长亮简介页：电脑端底部按钮放大，与卡片字号匹配 */
+@media (min-width: 1024px) {
+  .about-page .about-page__btn {
+    @apply h-[110px] px-16 text-4xl rounded-[28px] gap-4;
+  }
+}
+
 /* 电话号码保持白色，继承自.btn的text-white */
 
 /* 回到顶部按钮动画 */
