@@ -241,6 +241,19 @@ h6 {
   }
 }
 
+/* 电脑端首屏：说明文字和按钮放大，文字区放宽，与标题比例协调 */
+@media (min-width: 1024px) {
+  .hero .hero__text {
+    max-width: 720px;
+  }
+  .hero .hero__text .artistic-subtitle {
+    @apply text-3xl leading-snug max-w-none mb-5;
+  }
+  .hero .hero__text .btn {
+    @apply h-[78px] px-10 text-3xl rounded-[22px] gap-3;
+  }
+}
+
 /* 电话号码保持白色，继承自.btn的text-white */
 
 /* 回到顶部按钮动画 */
