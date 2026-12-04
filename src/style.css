@@ -229,11 +229,6 @@ h6 {
   @apply bg-white text-green-600 shadow-lg;
 }
 
-/* 新闻中心页：隐藏文章折叠的默认三角（Safari） */
-.news-article summary::-webkit-details-marker {
-  display: none;
-}
-
 /* 主页底部联系区块：电脑端按钮放大，与标题字号匹配 */
 @media (min-width: 1024px) {
   .contact .contact__btn {
@@ -251,6 +246,20 @@ h6 {
   }
   .hero .hero__text .btn {
     @apply h-[78px] px-10 text-3xl rounded-[22px] gap-3;
+  }
+}
+
+/* 回收项目页：电脑端拨号按钮放大，与卡片字号匹配 */
+@media (min-width: 1024px) {
+  .projects-list .projects-list__btn {
+    @apply h-[110px] px-16 text-4xl rounded-[28px] gap-4;
+  }
+}
+
+/* 荣誉资质页：电脑端按钮放大，与卡片字号匹配 */
+@media (min-width: 1024px) {
+  .honors-list .honors-list__btn {
+    @apply h-[110px] px-16 text-4xl rounded-[28px] gap-4;
   }
 }
 
